@@ -31,6 +31,33 @@
             font-weight: bold;
         }
 
+        #parsed-text h2 {
+            color: #2a4d69;
+            font-size: 1.45rem;
+            font-weight: bold;
+            margin: 2.2rem 0 0.85rem 0;
+            padding-bottom: 0.35rem;
+            border-bottom: 2px solid #e2d5b5;
+            line-height: 1.35;
+        }
+
+        #parsed-text h1 + h2 {
+            margin-top: 0.75rem;
+        }
+
+        #parsed-text h3 {
+            color: #4a6b82;
+            font-size: 1.18rem;
+            font-weight: 600;
+            font-style: italic;
+            margin: 1.5rem 0 0.6rem 0;
+            line-height: 1.35;
+        }
+
+        #parsed-text h2 + h3 {
+            margin-top: 0.5rem;
+        }
+
         #parsed-text p {
             margin-bottom: 1.2rem;
             text-indent: 1.5rem;
@@ -115,7 +142,9 @@
         // ==========================================
         // CONFIGURATION
         // ==========================================
-        const BASE_URL = "https://alexanderortizcuellar.github.io/bible-summary/bible"; 
+        const BASE_URL = window.location.protocol === "file:"
+            ? "https://alexanderortizcuellar.github.io/bible-summary/bible"
+            : "./bible";
         
         let booksData = [];
         let currentBookIndex = null;
@@ -310,7 +339,11 @@
 
                 line = line.replace(/==([^=]+)==/g, '<span class="highlight">$1</span>');
 
-                if (line.startsWith(">")) {
+                if (line.startsWith("### ")) {
+                    html += `<h3>${line.substring(4).trim()}</h3>`;
+                } else if (line.startsWith("## ")) {
+                    html += `<h2>${line.substring(3).trim()}</h2>`;
+                } else if (line.startsWith(">")) {
                     html += `<blockquote>${line.substring(1).trim()}</blockquote>`;
                 } else {
                     html += `<p>${line}</p>`;

@@ -1,8 +1,53 @@
 [
 	{
-		"index":1,
-		"name":"Γένεση",
-		"chapters":50
+		"index": 1,
+		"name": "Γένεση",
+		"chapters": 50
+	},
+	{
+		"index": 2,
+		"name": "Έξοδος",
+		"chapters": 40
+	},
+	{
+		"index": 6,
+		"name": "Ιησούς του Ναυή",
+		"chapters": 24
+	},
+	{
+		"index": 7,
+		"name": "Κριτές",
+		"chapters": 21
+	},
+	{
+		"index": 8,
+		"name": "Ρουθ",
+		"chapters": 4
+	},
+	{
+		"index": 9,
+		"name": "Α΄ Σαμουήλ",
+		"chapters": 31
+	},
+	{
+		"index": 10,
+		"name": "Β΄ Σαμουήλ",
+		"chapters": 24
+	},
+	{
+		"index": 17,
+		"name": "Εσθήρ",
+		"chapters": 10
+	},
+	{
+		"index": 27,
+		"name": "Δανιήλ",
+		"chapters": 12
+	},
+	{
+		"index": 32,
+		"name": "Ιωνάς",
+		"chapters": 4
 	},
 	{
 		"index": 40,
